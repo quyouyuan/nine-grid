@@ -1,0 +1,7 @@
+{
+  "appId": "com.ninegrid.tool",
+  "appName": "九宫格相机工具",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
+

@@ -1,0 +1,17 @@
+{
+  "name": "九宫格相机工具",
+  "short_name": "九宫格",
+  "start_url": "/nine-grid/",
+  "display": "standalone",
+  "background_color": "#111111",
+  "theme_color": "#646cff",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
+
