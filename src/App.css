@@ -76,6 +76,11 @@
   }
 }
 
+.grid.camera.single {
+  grid-template-columns: minmax(240px, 70vmin);
+  justify-content: center;
+}
+
 .cell {
   position: relative;
   width: 100%;
